@@ -63,8 +63,7 @@ Finalizing designs before prototyping and development.
 ---
 
 ### Example Explanation
-If the wireframe shown here focuses only on structure with simple boxes and placeholders (no color, real text, or styling), it represents a **low-fidelity wireframe**.  
-If it includes actual images, fonts, and color schemes, it’s a **high-fidelity wireframe**.
+The example given tends to be **high-fidelity wireframe** since it includes elements such as images, fonts and color schemes.
 
 ---
 
